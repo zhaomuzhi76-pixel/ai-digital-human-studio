@@ -16,11 +16,12 @@
 
 # 🧠 UI 截图（当前系统）
 
-> 当前 AI Studio 前端界面（真实运行截图）
+当前 AI Studio 前端界面（真实运行截图）
 
-![AI Studio UI](image\(3\).png)
+<img width="1456" height="806" alt="image" src="https://github.com/user-attachments/assets/ee1c220e-4e02-48a0-a750-5e1c64fca0cd" />
 
----
+
+
 
 # ✨ 核心功能模块
 
