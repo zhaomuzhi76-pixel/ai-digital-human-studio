@@ -1,16 +1,23 @@
-# 🚀 AI Studio · Digital Human & Multimedia Intelligence Platform
+# 🚀 AI Studio
 
-一站式 **AI 多媒体智能平台（Digital Human + Video + Voice + Image + RAG + Real-time Streaming）**
+## Enterprise AI Multimedia Platform
 
-基于多模型、多服务、多 Agent 架构构建，支持：
+AI Studio 是一个基于大语言模型、多媒体 AI 引擎与数字人技术构建的综合智能平台。
 
-* 🎥 AI 视频处理 / 视频翻译 / 视频生成
-* 🧑‍💻 数字人实时驱动（SadTalker + WebRTC）
-* 🗣️ 语音合成 / 语音克隆（GPT-SoVITS / XTTS / Voice-Pro）
-* 🧠 多 Agent 编排（Backend Orchestrator）
-* 📡 WebSocket 实时事件流
-* 🧩 插件化 AI 服务注册体系
-* 🖥️ 商业级 AI Studio 前端大屏（React）
+项目整合了：
+
+* 数字人生成
+* 数字人口播
+* AI 修图
+* AI 视频生成
+* AI 视频翻译
+* 语音克隆
+* TTS 语音合成
+* WebRTC 实时流媒体
+* 多模型路由
+* Agent 编排系统
+
+目标是构建一个统一的 AI 多媒体生产平台，实现从文本、图片、音频到视频的完整生成链路。
 
 ---
 
@@ -21,353 +28,344 @@
 <img width="1456" height="806" alt="image" src="https://github.com/user-attachments/assets/ee1c220e-4e02-48a0-a750-5e1c64fca0cd" />
 
 
+# ✨ 功能模块
 
-
-# ✨ 核心功能模块
-
-## 🎬 1. AI 视频翻译器（核心模块）
+## 🎭 AI数字人客服
 
 支持：
 
-* 🎙️ 视频语音识别（ASR）
-* 🌍 多语言字幕翻译
-* 🧾 自动字幕生成
-* 🔊 智能配音（TTS）
-* 🎥 视频合成输出
+* 文本驱动数字人
+* 语音驱动数字人
+* 实时口型同步
+* 表情驱动
+* 数字人口播视频生成
 
-特点：
+技术栈：
 
-* 支持 MP4 / AVI / MKV
-* 支持 URL 输入 / 本地上传
-* 支持 GPU 加速
-
----
-
-## 🧑‍💻 2. AI 数字人系统
-
-基于：
-
-* SadTalker（驱动口型 + 表情）
-* WebRTC 实时流
-* Frame Streaming Pipeline
-
-功能：
-
-* 文本 → 语音 → 数字人口播
-* 实时视频生成
-* 动态表情驱动
-* 流式推送
+* SadTalker
+* WebRTC
+* Streaming Pipeline
 
 ---
 
-## 🗣️ 3. 语音系统（Voice Stack）
+## 🎨 AI修图
 
-集成多 TTS 引擎：
+支持：
+
+* 图片编辑
+* 图片增强
+* 智能重绘
+* 局部修改
+* AI图像生成
+
+技术栈：
+
+* Qwen Image
+* 图像处理 Worker
+
+---
+
+## 🎬 AI数字人视频
+
+支持：
+
+* 图片 + 音频生成数字人视频
+* 批量数字人视频生成
+* 视频合成
+* 音视频同步
+
+技术栈：
+
+* SadTalker
+* FFmpeg
+
+---
+
+## ✨ AI视频生成
+
+支持：
+
+* 文本生成视频
+* 图片生成视频
+* AI视频合成
+* 视频后处理
+
+支持接入多种视频生成模型。
+
+---
+
+## 🌍 AI视频翻译
+
+支持：
+
+* 视频上传
+* 视频链接解析
+* 语音识别
+* 字幕翻译
+* 自动配音
+* 多语言视频输出
+
+支持：
+
+* 中文字幕
+* 英文字幕
+* 日语字幕
+* 韩语字幕
+
+等多语言处理能力。
+
+---
+
+## 🎙️ AI语音系统
+
+支持：
+
+* 语音克隆
+* TTS
+* 多语言语音生成
+* 实时语音流
+
+集成：
 
 * GPT-SoVITS
 * XTTS
 * Voice-Pro
-* Edge TTS
-
-能力：
-
-* 语音克隆
-* 情感语音
-* 多语言支持
-* 实时语音流
 
 ---
 
-## 🧠 4. AI 图像与视频处理
-
-模块：
-
-* AI 修图
-* 视频增强
-* AI 视频生成
-* 视频 AI 检测（红框识别）
-
-支持：
-
-* YOLO / CV detection pipeline
-* worker_video_ai
-* 实时推理 overlay
-
----
-
-## 📡 5. 实时通信系统（核心）
-
-### WebSocket Event Bus
-
-路径：
-
-```
-backend/core/event_bus.py
-backend/streaming/webrtc_hub.py
-backend/gateway/ws_gateway.py
-```
-
-能力：
-
-* 实时状态推送
-* AI 任务进度流
-* 视频帧流
-* 告警推送（红色闪烁 UI）
-
----
-
-## 🎯 6. AI Studio 前端（React）
-
-路径：
-
-```
-frontend-react/
-```
-
-核心模块：
-
-* App.jsx（主控制台）
-* modules/
-
-  * DigitalHumanStudio
-  * VideoTranslate
-  * ImageStudio
-* event/
-
-  * websocket client
-* hooks/
-
-  * useStream
-  * useWebSocket
-
-特性：
-
-* 商业级 Dashboard UI
-* 实时状态灯（GPU / Worker / Queue）
-* 左侧模块导航
-* 视频上传 + 预览 + 流式反馈
-
----
-
-# 🏗️ 系统架构（完整）
+# 🏗 系统架构
 
 ```text
-                    ┌──────────────────────┐
-                    │     Frontend UI      │
-                    │   (React AI Studio)  │
-                    └─────────┬────────────┘
-                              │ WebSocket
-                              ▼
-              ┌────────────────────────────────┐
-              │        Gateway Layer           │
-              │ ws_gateway / video_gateway    │
-              └────────────┬───────────────────┘
-                           │
-          ┌────────────────┼───────────────────┐
-          ▼                ▼                   ▼
+                        AI Studio
+                             │
+                             ▼
 
-   Video AI Service   Voice Service     Image Service
-   (SadTalker)        (TTS/Clone)       (Qwen Image)
+                    Frontend React UI
 
-          │                │                   │
-          ▼                ▼                   ▼
+                             │
+                             ▼
 
-   Worker Pool       GPU Scheduler      AI Models
+                     Gateway Layer
 
-          └──────────────┬────────────────────┘
-                         ▼
-              Core Event Bus (Redis / Memory)
-                         ▼
-                  Orchestrator Engine
-          (digital_human_engine.py)
+      ┌──────────────┬──────────────┬──────────────┐
+
+      ▼              ▼              ▼
+
+ Image Gateway  Voice Gateway  Video Gateway
+
+      │              │              │
+
+      ▼              ▼              ▼
+
+ Image Worker   Voice Worker   Video Worker
+
+      │              │              │
+
+      └──────────────┴──────────────┘
+
+                     Event Bus
+
+                          │
+
+                          ▼
+
+                Digital Human Engine
+
+                          │
+
+        ┌─────────────────┼─────────────────┐
+
+        ▼                 ▼                 ▼
+
+    SadTalker       GPT-SoVITS       XTTS
+
 ```
 
 ---
 
-# 🧩 后端核心模块
+# 📂 项目结构
 
-## 📦 backend/gateway
+```text
+frontend-react/
+│
+├── modules/
+│   ├── DigitalHumanStudio
+│   ├── ImageStudio
+│   ├── VideoStudio
+│   ├── VideoTranslate
+│   └── VoiceStudio
+│
 
-* video_gateway.py → 视频处理入口
-* image_gateway.py → 图像处理
-* ws_gateway.py → WebSocket
-* voice_api_gateway.py → TTS API
-* xtts_gateway.py → XTTS
+backend/
+│
+├── gateway/
+├── workers/
+├── orchestrator/
+├── services/
+├── streaming/
+├── llm/
+├── registry/
+└── storage/
+
+SadTalker/
+GPT-SoVITS/
+voice-pro/
+DiariZen/
+```
 
 ---
 
-## 🧠 backend/orchestrator
+# ⚙️ 核心组件
 
-```
-digital_human_engine.py
-```
+## Digital Human Engine
 
 负责：
 
-* 任务编排
-* 多 Agent 调度
-* 视频→语音→合成 pipeline
+* 数字人生成
+* 实时口播
+* 视频合成
 
 ---
 
-## ⚙️ backend/workers
+## Worker Cluster
 
+包含：
+
+* worker_image.py
 * worker_video.py
 * worker_video_ai.py
-* worker_image.py
 * worker_voice_clone.py
 * worker_sadtalker.py
 
-👉 全部异步 GPU worker
+实现异步任务处理。
 
 ---
 
-## 🧠 backend/llm
+## Gateway Layer
 
-* llm_router.py
-* GPT / Qwen / DeepSeek 调度
+统一 API 入口：
 
----
-
-# 🎥 视频处理流程（核心）
-
-```text
-Upload Video / URL
-        │
-        ▼
-ASR (Whisper / Faster-Whisper)
-        │
-        ▼
-Translation (LLM)
-        │
-        ▼
-TTS (SoVITS / XTTS)
-        │
-        ▼
-SadTalker Lip Sync
-        │
-        ▼
-Video Composer
-        │
-        ▼
-Final Output Stream
-```
+* image_gateway.py
+* video_gateway.py
+* digitalhuman_api.py
+* voice_api_gateway.py
 
 ---
 
-# 📡 WebSocket 实时事件
+## Event Bus
 
-支持事件：
+负责：
 
-* task_start
-* progress_update
-* frame_stream
-* warning_alert
-* gpu_status
-
-前端表现：
-
-* 🔴 红色闪烁告警
-* 📊 进度条实时更新
-* 🎥 视频流窗口更新
-* 🟢 GPU 在线状态灯
+* 实时消息推送
+* WebSocket事件
+* Worker状态同步
 
 ---
 
-# 🧪 测试模式（无摄像头）
+# 🚀 技术栈
 
-支持三种模拟输入：
+## Frontend
 
-## 1️⃣ 图片模拟摄像头
+* React
+* Vite
+* WebSocket
 
-* 上传图片
-* 转换为视频帧流
-* 模拟实时 detection
+## Backend
 
-## 2️⃣ 视频模拟摄像头
+* FastAPI
+* Python
 
-* 上传 MP4
-* 按帧播放 + WebSocket 推流
+## AI Models
 
-## 3️⃣ URL 模拟流
+* Qwen
+* GPT-SoVITS
+* XTTS
+* SadTalker
 
-* 视频链接输入
-* 后端拉流处理
+## Multimedia
+
+* FFmpeg
+* WebRTC
+
+## Infrastructure
+
+* PM2
+* Nginx
+* Cloudflare Tunnel
+* Docker
 
 ---
 
 # 🚀 快速启动
 
-## 1️⃣ 后端
+启动后端：
 
 ```bash
 python backend/ENTRYPOINT.py
 ```
 
----
-
-## 2️⃣ WebSocket Gateway
-
-```bash
-python backend/gateway/ws_gateway.py
-```
-
----
-
-## 3️⃣ 前端
+启动前端：
 
 ```bash
 cd frontend-react
+
 npm install
+
 npm run dev
 ```
 
----
-
-## 4️⃣ AI Worker
+启动 Worker：
 
 ```bash
-python backend/workers/worker_video_ai.py
+python backend/workers/worker_image.py
+
+python backend/workers/worker_video.py
+
+python backend/workers/worker_voice_clone.py
 ```
 
 ---
 
-# 🐳 Docker（可选）
+# 🛣 Roadmap
 
-```bash
-docker compose up -d
-```
-
----
-
-# 📊 系统能力总结
-
-| 模块          | 状态 |
-| ----------- | -- |
-| 视频AI        | ✅  |
-| 数字人         | ✅  |
-| 语音克隆        | ✅  |
-| 实时WebSocket | ✅  |
-| 前端大屏        | ✅  |
-| GPU Worker  | ✅  |
-
----
-
-# 🧭 Roadmap
-
-* [ ] AI Studio 任务编排 UI
-* [ ] Redis Event Bus 升级
-* [ ] 多 GPU 调度
-* [ ] WebRTC 数字人实时互动
-* [ ] 3D Avatar 引擎
-* [ ] 多人会议数字人
+* [ ] 多Agent协作系统
+* [ ] AI工作流编排
+* [ ] MCP工具集成
+* [ ] 数字人实时互动
+* [ ] 多模型自动路由
+* [ ] GPU调度中心
+* [ ] SaaS多用户管理
+* [ ] 企业知识库接入
 
 ---
 
 # 👨‍💻 Author
 
-GitHub: https://github.com/zhaomuzhi76-pixel
+GitHub:
+
+https://github.com/zhaomuzhi76-pixel
 
 ---
 
-# ⭐ 如果这个项目有帮助，请点 Star
+# 📜 License
+
+MIT License
+
+如果这个项目对你有帮助，欢迎 Star ⭐
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
