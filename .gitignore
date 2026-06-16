@@ -1,0 +1,113 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# 日志文件
+logs/
+*.log
+
+# 模型文件（预训练权重，体积巨大）
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.trt
+*.partial
+checkpoints/
+pretrained_models/
+*.pth.tar
+
+# 特定模型的权重目录
+GPT-SoVITS/pretrained_models/
+SadTalker/checkpoints/
+SadTalker/gfpgan/weights/
+voice-pro/model/
+voice-pro/rvc/
+DiariZen/*/ckpt_utils.py  # 但保留代码
+
+# 数据库文件
+*.sqlite3
+*.db
+
+# 存储目录（用户上传/生成的文件）
+storage/
+output/
+results/
+backend/storage/
+backend/static/images/
+backend/storage/images/
+backend/storage/audio/
+backend/storage/video/
+backend/storage/composed_videos/
+backend/storage/sadtalker/
+backend/storage/xtts/
+backend/storage/voices/
+backend/storage/uploads/
+
+# 前端构建文件
+frontend-react/dist/
+frontend-react/node_modules/
+frontend-react/.vite/
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 临时文件
+*.tmp
+*.bak
+.DS_Store
+temp/
+*.pid
+
+# Docker 相关
+*.pid
+docker-compose.override.yml
+
+# 其他大文件
+*.tar.gz
+*.zip
+*.wav
+*.mp4
+*.avi
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# 如果 data/ 中包含原始素材，也可以排除（可选）
+# data/
+
+# 特定子目录下的缓存
+DiariZen/logs/
+GPT-SoVITS/logs/
+voice-pro/logs/
+a2f_cache/
+
+# 云服务配置（可能含密钥）
+cloudflared/config.yml
+*.pem
+*.key
+
+# 其他
+*.exe
+*.msi
+*.deb
